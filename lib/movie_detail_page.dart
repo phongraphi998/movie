@@ -85,7 +85,32 @@ class MovieDetailPage extends StatelessWidget {
                             fontWeight: FontWeight.bold,
                           ),
                         ),
-                        const SizedBox(height: 16),
+                        const SizedBox(height: 8),
+                        Row(
+                          children: [
+                            if (movie.releaseDate.isNotEmpty)
+                              Text(
+                                movie.releaseDate,
+                                style: TextStyle(
+                                  color: Colors.grey[300],
+                                  fontSize: 14,
+                                ),
+                              ),
+                            if (movie.releaseDate.isNotEmpty)
+                              const SizedBox(width: 12),
+                            const Icon(Icons.star, color: Colors.amber, size: 18),
+                            const SizedBox(width: 6),
+                            Text(
+                              movie.voteAverage.toStringAsFixed(1),
+                              style: const TextStyle(
+                                color: Colors.white,
+                                fontSize: 14,
+                                fontWeight: FontWeight.bold,
+                              ),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 8),
                         Row(
                           children: [
                             ElevatedButton.icon(
